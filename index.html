@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ألغاز علماء الصف الثالث</title>
+<meta name="claude:search" content="موقع ألغاز تفاعلي بالعربية لعلوم الصف الثالث الابتدائي (الفصل الأول). ثلاث غرف بأربعة دروس لكل غرفة، ولكل درس لغزان للتفكير العليا: تصنيف وتنبؤ وتقويم وابتكار وحل مشكلات. تجمع الطالبة النجوم وتفتح صندوق الكنز وتحصل على شهادة. فيه دليل للمعلمة. بألوان هادئة وبطاقات كبيرة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f8f5; --surface:#ffffff; --ink:#15303f; --muted:#587080; --line:#d6e5dd;
+  --brand:#0f6b73; --u1:#2a9456; --u2:#1c78a8; --u3:#bd6419; --star:#f5b700;
+  --good:#1b9a55; --goodbg:#e3f6ea; --bad:#d63e49; --badbg:#fdeaec; --soft:#e8f2ee; --onc:#fff;
+  --f:"Cairo","Segoe UI",Tahoma,Arial,sans-serif; --r:16px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0e1c23; --surface:#162932; --ink:#e8f2ef; --muted:#9ab3bb; --line:#294552;
+  --brand:#4fc1c9; --u1:#55c283; --u2:#5db4e2; --u3:#f0a05a; --star:#ffd23f;
+  --good:#52d38b; --goodbg:#143a29; --bad:#ff7a84; --badbg:#41202a; --soft:#1d3640; --onc:#06222a; color-scheme:dark;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-size:18px;line-height:1.8}
+h1,h2,h3,h4{line-height:1.4;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:2px solid var(--line)}
+.top div{max-width:960px;margin:auto;display:flex;align-items:center;gap:12px;padding:8px 16px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:20px;color:var(--brand);text-decoration:none;margin-inline-end:auto}
+nav{display:flex;gap:6px}
+nav a{padding:6px 14px;border-radius:99px;text-decoration:none;font-weight:600;font-size:16px;color:var(--muted)}
+nav a.on{background:var(--soft);color:var(--brand)}
+#stars{font-weight:700;background:var(--soft);border-radius:99px;padding:4px 14px;font-size:16px}
+#stars small{color:var(--muted);font-weight:400}
+.sico{color:var(--star)}
+main{max-width:960px;margin:auto;padding:20px 16px 56px}
+.btn{display:inline-block;border:0;background:var(--brand);color:var(--onc);font-weight:700;padding:10px 22px;border-radius:99px;cursor:pointer;text-decoration:none;font-size:17px;box-shadow:0 2px 0 rgba(21,48,63,.08)}
+.btn.alt{background:var(--star);color:#3a2a00}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand);box-shadow:none}
+.btn:active{transform:translateY(1px)}
+</style>
+<header class="top"><div><a class="brand" href="#home">ألغاز علماء الصف الثالث</a><nav aria-label="التنقل"><a href="#home">الألغاز</a><a href="#teacher">دليل المعلمة</a></nav><span id="stars"></span></div></header>
+<main id="app"></main>
+<style>
+.hero{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:var(--surface);border:2px solid var(--line);border-radius:24px;padding:24px}
+.eyebrow{margin:0 0 4px;color:var(--muted);font-weight:600;font-size:15px}
+.hero h1{font-size:34px;font-weight:800}
+.lead{margin:8px 0 14px;max-width:54ch}
+.namebox label{display:block;font-weight:600;font-size:15px;color:var(--muted)}
+.namebox div{display:flex;gap:8px;flex-wrap:wrap}
+.namebox input{flex:1;min-width:160px;max-width:280px;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:6px 12px;font:inherit;color:inherit}
+.prog{text-align:center}
+.ring{--p:0;width:124px;height:124px;border-radius:50%;background:conic-gradient(var(--star) calc(var(--p)*1%),var(--soft) 0);display:grid;place-items:center;margin:0 auto 6px;position:relative}
+.ring::before{content:"";position:absolute;inset:12px;background:var(--surface);border-radius:50%}
+.ring b{position:relative;font-size:26px;font-weight:800}
+.prog p{margin:0;line-height:1.5}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:16px 0}
+.how div{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:8px 14px;font-weight:600;font-size:16px}
+.how b{color:var(--brand)}
+.room{margin-top:22px;background:var(--surface);border:2px solid var(--line);border-top:8px solid var(--uc);border-radius:20px;padding:16px 18px 20px}
+.room>header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.un{width:44px;height:44px;border-radius:12px;background:var(--uc);color:var(--onc);display:grid;place-items:center;font-weight:800;font-size:22px;flex:none}
+.room h2{font-size:23px}
+.room h2 small{display:block;font-size:15px;color:var(--muted);font-weight:600}
+.key{margin-inline-start:auto;font-weight:700;font-size:15px;background:var(--soft);border-radius:99px;padding:2px 14px}
+.key.open{background:var(--goodbg);color:var(--good)}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:14px}
+.lcard{display:flex;flex-direction:column;gap:2px;text-decoration:none;background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:12px 14px;transition:border-color .15s,transform .15s}
+.lcard:hover{border-color:var(--uc);transform:translateY(-2px)}
+.lcard .art{font-size:26px;letter-spacing:4px}
+.lcard .lt{font-size:14px;color:var(--muted);font-weight:600}
+.lcard b{font-size:19px;line-height:1.5}
+.lcard .ls{margin-top:4px;color:var(--star);font-weight:700;letter-spacing:2px;font-size:17px}
+.foot{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+.treasure{margin-top:22px;text-align:center;background:var(--goodbg);border:2px solid var(--good);border-radius:20px;padding:16px}
+.cert{margin:12px auto;max-width:520px;border:6px double var(--star);border-radius:18px;padding:20px;background:var(--bg)}
+.cert p{margin:4px 0}.c1{font-size:28px;font-weight:800;color:var(--brand)}.cn{font-size:30px;font-weight:800;border-bottom:2px dotted var(--muted);display:inline-block;padding:0 24px;margin:6px 0!important}.cd{color:var(--muted);font-size:15px}
+</style>
+<style>
+.back{display:inline-block;margin-bottom:8px;text-decoration:none;color:var(--muted);font-weight:600}
+.lhead{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--uc);color:var(--onc);border-radius:22px;padding:18px 22px;margin-bottom:16px}
+.lhead .eyebrow{color:inherit;opacity:.85}
+.lhead h1{font-size:30px;font-weight:800}
+.bigart{font-size:40px;letter-spacing:6px;white-space:nowrap}
+.act{background:var(--surface);border:2px solid var(--line);border-radius:var(--r);padding:14px 18px;margin-bottom:16px}
+.act.fin{border-color:var(--good)}
+.act h3{font-size:21px;display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.act h3 span{width:34px;height:34px;border-radius:50%;background:var(--uc);color:var(--onc);display:grid;place-items:center;font-size:18px;flex:none}
+.meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.skill{background:var(--soft);border-radius:99px;padding:0 14px;font-size:14px;font-weight:700;color:var(--uc)}
+.pst{color:var(--star);font-weight:800;letter-spacing:2px}
+.story{margin:0 0 10px;font-weight:600}
+.hint{color:var(--muted);font-size:15px;margin:0 0 10px}
+.pfoot{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.pfoot .btn{padding:4px 16px;font-size:15px}
+.hintbox{margin:0;background:var(--soft);border-radius:12px;padding:4px 12px;font-size:15px;font-weight:600}
+.mi,.tile,.opt{border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:8px 12px;text-align:right;cursor:pointer;font-weight:600;line-height:1.6;color:var(--ink)}
+.mi.sel,.tile.sel,.opt.sel{border-color:var(--brand);background:var(--soft);box-shadow:0 0 0 3px var(--soft)}
+.mi.ok,.tile.ok{border-color:var(--good);background:var(--goodbg);cursor:default}
+.no{animation:shake .4s;border-color:var(--bad)!important;background:var(--badbg)!important}
+@keyframes shake{20%{transform:translateX(6px)}40%{transform:translateX(-6px)}60%{transform:translateX(4px)}80%{transform:translateX(-4px)}}
+.tray{display:flex;flex-wrap:wrap;gap:8px;min-height:48px;margin-bottom:12px}
+.buckets{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:10px}
+.bucket{border:2px dashed var(--uc);border-radius:14px;padding:8px;cursor:pointer;background:var(--bg);min-width:0}
+.bucket h4{text-align:center;font-size:18px;color:var(--uc);margin-bottom:6px}
+.drop{display:flex;flex-direction:column;gap:6px;min-height:44px}
+.slots{list-style:none;counter-reset:o;padding:0;margin:0 0 12px;display:grid;gap:6px}
+.slot{counter-increment:o;min-height:46px;border:2px dashed var(--line);border-radius:12px;padding:6px 14px 6px 12px;display:flex;align-items:center;gap:10px;font-weight:600}
+.slot::before{content:counter(o,arabic-indic);width:30px;height:30px;border-radius:50%;background:var(--soft);display:grid;place-items:center;flex:none;font-weight:800}
+.slot.on{border-style:solid;border-color:var(--good);background:var(--goodbg)}
+.slot.on::before{background:var(--good);color:#fff}
+.opts{display:grid;gap:8px;margin-bottom:8px}
+.opt{display:flex;gap:12px;align-items:center;font-size:18px;width:100%}
+.opt b{flex:none;width:32px;height:32px;border-radius:50%;background:var(--soft);display:grid;place-items:center}
+.opt:hover:not(:disabled){border-color:var(--brand)}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--good);background:var(--goodbg)}.opt.right b{background:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong b{background:var(--bad);color:#fff}
+.fbq{margin:10px 0;padding:8px 16px;border-radius:12px}.fbq p{margin:2px 0 0}
+.fbq.good{background:var(--goodbg)}.fbq.bad{background:var(--badbg)}
+.clues{margin:0 0 10px;padding:0;list-style:none;display:grid;gap:6px}
+.clues li{background:var(--soft);border-radius:12px;padding:6px 14px;font-weight:600}
+.slotg{margin-bottom:10px}.slotg h4{font-size:17px;color:var(--uc);margin-bottom:4px}
+.slotg .opts{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.win{margin-top:12px;background:var(--good);color:var(--onc);border-radius:12px;padding:6px 16px;text-align:center;font-weight:800}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px;background:var(--surface)}
+th,td{border:2px solid var(--line);padding:6px 10px;text-align:right;vertical-align:top}
+th{background:var(--soft)}
+.tp{background:var(--surface);border:2px solid var(--line);border-radius:var(--r);padding:14px 18px;margin-bottom:16px}
+.tp h2{font-size:22px;color:var(--brand);margin-bottom:6px}
+.tp ul,.tp ol{margin:0;padding-inline-start:22px}
+@media (max-width:640px){
+  body{font-size:17px}
+  .hero{grid-template-columns:1fr}.hero h1{font-size:28px}.lhead h1{font-size:25px}.bigart{display:none}
+  .buckets{grid-template-columns:1fr}.brand{font-size:18px}
+}
+</style>
+<script>
+/* المحتوى مأخوذ من دروس علوم الصف الثالث الابتدائي، الفصل الأول (١٢ درساً)، ولكل درس لغزان للتفكير العليا */
+const UNITS = [
+  { id: 1, name: "غرفة الحياة", sub: "الوحدة الأولى: المخلوقات الحية", color: "var(--u1)", ls: [1, 2, 3, 4] },
+  { id: 2, name: "غرفة حراس البيئة", sub: "الوحدة الثانية: النظام البيئي", color: "var(--u2)", ls: [5, 6, 7, 8] },
+  { id: 3, name: "غرفة مستكشفات الأرض", sub: "الوحدة الثالثة: الأرض ومواردها", color: "var(--u3)", ls: [9, 10, 11, 12] }
+];
+const SK = {
+  "التصنيف": "أضع الأشياء في مجموعات حسب صفة مشتركة، وأبرّر",
+  "الاستنتاج": "أصل إلى الجواب من التلميحات والملاحظات",
+  "التنبؤ": "أتوقع ما سيحدث قبل أن أعرف النتيجة",
+  "تحليل السبب والنتيجة": "أربط ما يحدث بسببه",
+  "التسلسل السببي": "أرتّب الأحداث كما تحدث، كل خطوة تقود إلى التي بعدها",
+  "المقارنة": "أجد ما يتشابه وما يختلف",
+  "تحليل العلاقات": "أفهم كيف يؤثر مخلوق أو شيء في غيره",
+  "الابتكار": "أصمّم شيئاً جديداً يناسب الموقف",
+  "التفسير": "أذكر السبب وأقول «لأنّ…»",
+  "التطبيق": "أستخدم ما تعلّمته في مواقف جديدة",
+  "التقويم": "أحكم على الخيارات وأختار الأفضل مع التبرير",
+  "حل المشكلات": "أجد حلاً لموقف صعب",
+  "تفسير البيانات": "أقرأ الأرقام وأستخرج منها قراراً"
+};
+/* أنواع الألغاز: odd دخيل · riddle لغز تلميحات · choice اختيار مع تفسير · multi اختيار متعدد · sort تصنيف · order ترتيب · build تصميم */
+const LESSONS = {
+1: { u: 1, title: "المخلوقات الحية وحاجاتها", art: "🌱 🐇 🪨", goal: "تمييز المخلوق الحي بخصائصه (النمو، الاستجابة، التكاثر) وأن الخلية وحدة البناء", pz: [
+  { type: "odd", skill: "التصنيف", title: "من الدخيل بين المخلوقات؟", story: "تسلّل دخيل متنكّر بين المخلوقات الحية! اكشفيه، ثم أخبري المحققة لماذا هو دخيل.", items: ["الأرنب", "شجرة الليمون", "الحرباء", "روبوت لعبة يتحرك"], odd: 3, reasons: ["لأنه لا ينمو ولا يتكاثر، فهو ليس مخلوقاً حياً", "لأنه أصغر حجماً من الأرنب", "لأنه لا يحب الماء"], right: 0, hint: "المخلوق الحي ينمو ويستجيب ويتكاثر. أيّها لا ينمو ولا يتكاثر؟" },
+  { type: "riddle", skill: "الاستنتاج", title: "لغز الوحدة الصغيرة", story: "اكتشفي الجواب بأقل عدد من التلميحات لتحصلي على نجوم أكثر.", clues: ["أنا صغيرة جداً ولا تراني العين المجردة.", "أنا الوحدة البنائية الأساسية لجسم كل مخلوق حي.", "تحتاجين إلى المجهر لتريني."], opts: ["الخلية", "الصخرة", "الغاز", "الماء"], right: 0, exp: "الخلايا هي الوحدات البنائية الأساسية لجميع المخلوقات الحية، ولا تُرى إلا بالمجهر." }
+]},
+2: { u: 1, title: "النباتات وأجزاؤها", art: "🌿 🥕 🍃", goal: "ربط كل جزء من النبات بوظيفته", pz: [
+  { type: "choice", skill: "التنبؤ", title: "ساق الكرفس الملوّنة", story: "وضعنا ساق كرفس في كوب ماء ملوّن بالأزرق. ماذا تتوقعين أن يحدث بعد ساعات؟", opts: [["الأوراق تتلوّن تدريجياً", "الساق ينقل الماء من الجذور إلى الأوراق، فيصعد الماء الملوّن معه."], ["لا يتغير شيء", "الساق ليس سداً؛ هو ينقل الماء والأملاح المعدنية إلى بقية الأجزاء."], ["الساق يذوب في الماء", "الساق تركيب يحمل أجزاء النبات ولا يذوب في الماء."]], right: 0, hint: "ما وظيفة الساق؟ فكّري في الماء." },
+  { type: "multi", skill: "تحليل السبب والنتيجة", title: "نبتة بلا جذور", story: "قُطعت جذور نبتة. ما الذي سيتأثر؟ اختاري كل الإجابات الصحيحة.", opts: ["تثبيتها في التربة", "امتصاص الماء", "امتصاص الأملاح المعدنية", "تخزين الغذاء", "لون الشمس", "قدرتها على المشي إلى مكان آخر"], right: [0, 1, 2, 3], exp: "الجذور تثبّت النبات وتمتص الماء والأملاح وتخزن الغذاء. أما النبات فلا يستطيع الانتقال أصلاً، ولا علاقة للجذور بلون الشمس.", hint: "تذكّري أربع فوائد للجذور." }
+]},
+3: { u: 1, title: "دورات حياة النباتات", art: "🌰 🌱 🌼", goal: "تتبّع نمو البذرة ودور النحل في التلقيح", pz: [
+  { type: "order", skill: "التسلسل السببي", title: "رحلة البذرة", story: "رتّبي مراحل نمو البذرة من البداية إلى النبات الكبير.", items: ["تُزرع البذرة في التربة", "تمتص البذرة الماء وتنتفخ", "ينمو الجذر لأسفل ويندفع الساق لأعلى", "تنمو الأوراق وتبدأ في صنع الغذاء"], hint: "تبدأ الرحلة بالتربة، وتنتهي بالأوراق التي تصنع الغذاء." },
+  { type: "choice", skill: "التنبؤ", title: "أين ذهب النحل؟", story: "قلّ عدد النحل كثيراً في مزرعة أزهار. ماذا تتوقعين أن يحدث للنباتات؟", opts: [["تُنتج الأزهار ثماراً وبذوراً أقل", "النحل ينقل حبوب اللقاح بين الأزهار، فإذا قلّ النحل قلّ التلقيح فقلّت الثمار."], ["تُنتج الأزهار ثماراً أكثر", "لو كان ذلك صحيحاً لما احتاجت الأزهار إلى من ينقل حبوب اللقاح."], ["تتحول الأزهار إلى جذور", "الأزهار تكوّن البذور والثمار ولا تتحول إلى جذور."]], right: 0, hint: "ماذا ينقل النحل من زهرة إلى أخرى؟" }
+]},
+4: { u: 1, title: "دورات حياة الحيوانات", art: "🐸 🪲 🥚", goal: "مقارنة دورة حياة الضفدع والخنفساء", pz: [
+  { type: "sort", skill: "المقارنة", title: "الضفدع أم الخنفساء أم كلاهما؟", story: "ضعي كل عبارة في المكان المناسب: للضفدع فقط، أو للخنفساء فقط، أو لهما معاً.", b: ["الضفدع فقط", "كلاهما", "الخنفساء فقط"], items: [["يفقس منه أبو ذنيبة", 0], ["تخرج منه يرقة", 2], ["يتنفس بالخياشيم وهو صغير", 0], ["تكوّن عذراء قشرة صلبة", 2], ["يبدأ حياته ببيضة", 1], ["يتكاثر بعد اكتمال النمو", 1]] },
+  { type: "riddle", skill: "الاستنتاج", title: "من أنا؟", story: "اكشفي المخلوق الغامض بأقل عدد من التلميحات.", clues: ["بدأتُ حياتي من بيضة.", "فقستُ فخرجتُ يرقة تتغذى على الحشرات.", "تحوّلتُ إلى عذراء وتكوّنت حولي قشرة صلبة.", "وفي النهاية صارت لي أجنحة حمراء."], opts: ["الخنفساء", "الضفدع", "السلحفاة", "الدجاجة"], right: 0, exp: "دورة حياة الخنفساء: بيضة، يرقة، عذراء، ثم خنفساء مكتملة النمو لها أجنحة حمراء." }
+]},
+5: { u: 2, title: "السلاسل والشبكات الغذائية", art: "🐇 🦁 🍄", goal: "فهم اعتماد المخلوقات على بعضها وأدوار المنتج والمستهلك والمحلل", pz: [
+  { type: "multi", skill: "تحليل العلاقات", title: "اختفى الأرنب!", story: "في سلسلة غذائية: نبات ← أرنب ← أسد. اختفى الأرنب فجأة. ماذا يحدث؟ اختاري كل الإجابات الصحيحة.", opts: ["يجد الأسد غذاءً أقل", "تزداد النباتات لأن من يأكلها قلّ", "تتوقف النباتات عن صنع غذائها", "تختفي الشمس"], right: [0, 1], exp: "الأسد يعتمد على الأرنب في غذائه، والنباتات يقلّ من يتغذى عليها. أما الشمس فمصدر الطاقة ولا تتأثر، والنباتات تواصل صنع غذائها.", hint: "من يأكل الأرنب؟ ومن كان الأرنب يأكله؟" },
+  { type: "sort", skill: "التصنيف", title: "منتج أم مستهلك أم محلل؟", story: "ساعدي في ترتيب مخلوقات الشبكة الغذائية في الأماكن الصحيحة.", b: ["منتج", "مستهلك", "محلل"], items: [["العشب", 0], ["الجمل", 1], ["البكتيريا", 2], ["النخلة", 0], ["الثعلب", 1], ["الديدان", 2]] }
+]},
+6: { u: 2, title: "التكيف", art: "🐪 🦔 🌵", goal: "ربط التكيفات بالبيئة التي تناسبها", pz: [
+  { type: "build", skill: "الابتكار", title: "صمّمي مخلوقاً للصحراء", story: "ستصمّمين مخلوقاً سيعيش في الصحراء الحارة. اختاري له القطع المناسبة.", slots: [{ n: "للمشي على الرمال", o: ["خفّان واسعان", "زعانف", "أكياس هوائية"], r: 0 }, { n: "للتعامل مع الماء", o: ["يتحمل العطش ونقص الماء", "يحتاج ماءً كثيراً كل ساعة", "يعيش تحت الماء"], r: 0 }, { n: "للغذاء", o: ["شفة مشقوقة تأكل النباتات الشوكية", "بقع ضوء تضلل الفرائس", "فرو سميك للبرد"], r: 0 }], reveal: "مخلوقك هو الجمل! خلق الله له تراكيب تساعده على البقاء في الصحراء.", hint: "اسألي: أي قطعة تناسب الصحراء الحارة الجافة؟" },
+  { type: "choice", skill: "التفسير", title: "ثعلب في الصحراء", story: "نُقل ثعلب قطبي من القطب الشمالي إلى صحراء حارة. ماذا تتوقعين؟", opts: [["يجد صعوبة في البقاء", "فروه السميك تكيّف مع البرد الشديد، فلا يناسب الحرارة."], ["يعيش أفضل من قبل", "الفرو السميك يحفظ الدفء وهو غير مفيد في الحر الشديد."], ["لا يتأثر أبداً", "لكل مخلوق تراكيب تناسب بيئته، وتغيير البيئة قد يعرّضه للخطر."]], right: 0, hint: "ما فائدة الفرو السميك؟" }
+]},
+7: { u: 2, title: "المخلوقات الحية تغيّر بيئاتها", art: "🕷️ 🐦 🌳", goal: "تقويم أثر تصرفات الإنسان وتطبيق الترشيد والتدوير وإعادة الاستخدام", pz: [
+  { type: "sort", skill: "التطبيق", title: "ترشيد أم تدوير أم إعادة استخدام؟", story: "ساعدي في تصنيف تصرفات تحمي البيئة.", b: ["ترشيد", "تدوير", "إعادة استخدام"], items: [["إغلاق الصنبور بعد الاستعمال", 0], ["صنع ورق جديد من ورق قديم", 1], ["استخدام كيس القماش مرات كثيرة", 2], ["إطفاء الأضواء عند الخروج", 0], ["صنع منتجات جديدة من علب معدنية قديمة", 1], ["ملء قارورة الماء مرة أخرى", 2]] },
+  { type: "choice", skill: "التقويم", title: "قاضية البيئة", story: "قُطعت أشجار قرية على سفح جبل، فبدأت التربة تنجرف. أي حل هو الأفضل؟", opts: [["زراعة أشجار جديدة", "الأشجار تنقّي الهواء وتوفر مأوى للحيوانات وتساعد جذورها في الحفاظ على التربة."], ["بناء سور صغير فقط", "السور وحده لا يعالج سبب انجراف التربة."], ["قطع ما تبقّى من الأشجار", "قطع الأشجار يزيد انجراف التربة والفيضانات ويقضي على المواطن الطبيعية."]], right: 0, hint: "أي حل يعالج السبب، لا النتيجة فقط؟" }
+]},
+8: { u: 2, title: "تغيّرات تؤثر في المخلوقات الحية", art: "🌊 🔥 🏜️", goal: "فهم أثر الكوارث وكيف نحمي الأنواع المهددة", pz: [
+  { type: "order", skill: "التسلسل السببي", title: "سلسلة الجفاف", story: "رتّبي ما يحدث عندما تنحبس الأمطار فترة طويلة.", items: ["تتوقف الأمطار فترة طويلة", "تجف الأنهار والبحيرات والتربة", "يقلّ الماء المتاح للمخلوقات الحية", "تهاجر بعض الحيوانات أو تتكيف، وتموت النباتات غالباً"], hint: "ابدئي بالسبب الأول: الأمطار." },
+  { type: "multi", skill: "حل المشكلات", title: "أنقذي الحبارى وغزال الردم", story: "طائر الحبارى وغزال الردم مهددان بالانقراض. اختاري كل ما يساعد على حمايتهما.", opts: ["منع الصيد الجائر", "منع الرعي الجائر", "حماية موطنهما من التدهور", "التوسع العمراني في موطنهما", "زيادة الصيد"], right: [0, 1, 2], exp: "الصيد الجائر والرعي الجائر وتدهور البيئة الطبيعية من أسباب التهديد، فحماية الموطن ومنع الصيد والرعي الجائرين يحميان الأنواع.", hint: "ما الذي يهدد هذه الأنواع؟ عكسه هو الحل." }
+]},
+9: { u: 3, title: "تغيّرات الأرض الفجائية", art: "🌋 🏔️ 🌍", goal: "فهم سبب الزلازل والبراكين وطرق الوقاية من انزلاق التربة", pz: [
+  { type: "choice", skill: "حل المشكلات", title: "بيت على السفح", story: "ستسكن عائلة على سفح جبل، وقد تضعف الأمطار الغزيرة تماسك التربة. ما أفضل خطة لحمايتهم؟", opts: [["زراعة النباتات وبناء مسطحات وجدران", "هذه طرق للوقاية من انزلاق التربة، فهي تثبّت الصخور والتربة والمياه."], ["قطع الأشجار لتوسيع الطريق", "قطع الأشجار يُضعف تثبيت التربة."], ["ترك التربة دون حماية", "التربة الضعيفة عرضة للانزلاق والانهيار بعد الأمطار الغزيرة."]], right: 0, hint: "ما الذي يثبّت التربة؟" },
+  { type: "order", skill: "التسلسل السببي", title: "كيف يحدث الزلزال؟", story: "رتّبي الأحداث التي تقود إلى الزلزال.", items: ["تتحرك صفائح القشرة وتنزلق", "يضغط بعضها على بعض وتتكون تشققات", "تتكسر الصخور", "تهتز الأرض"], hint: "الحركة أولاً، والاهتزاز آخراً." }
+]},
+10: { u: 3, title: "التجوية والتعرية", art: "🪨 💨 🏜️", goal: "التمييز بين التجوية والتعرية والترسيب وأثر الماء والرياح", pz: [
+  { type: "choice", skill: "التنبؤ", title: "الماء في شق الصخرة", story: "دخل ماء المطر شقاً في صخرة، ثم تجمّد وذاب مرات كثيرة. ماذا تتوقعين؟", opts: [["تزداد الشقوق ويتفتت الصخر تدريجياً", "تجمّد الماء داخل الشقوق يزيد تشققها، وعند الذوبان تتكرر العملية فتتفتت الصخور."], ["تصبح الصخرة أصلب", "الماء المتجمد يزيد الشقوق ولا يقوّي الصخر."], ["تتحول الصخرة إلى لابة", "اللابة هي الصهارة عندما تصل إلى السطح في البراكين."]], right: 0, hint: "ماذا يفعل الماء عندما يتجمد داخل شق ضيق؟" },
+  { type: "sort", skill: "التحليل", title: "تجوية أم تعرية أم ترسيب؟", story: "صنّفي كل موقف إلى العملية التي يمثلها.", b: ["تجوية", "تعرية", "ترسيب"], items: [["نبات ينمو في شق صخرة ويفككها", 0], ["نهر يحمل فتات الصخور بعيداً", 1], ["الرياح تنقل حبيبات الرمل", 1], ["الفتات يتجمع في مكان جديد فيتكون كثيب", 2], ["الماء يتجمد داخل شقوق الصخر", 0], ["السيل يترك الفتات في منخفض", 2]] }
+]},
+11: { u: 3, title: "التربة", art: "🟤 🌾 🪱", goal: "تفسير نسيج التربة وربطه بالاحتفاظ بالماء", pz: [
+  { type: "choice", skill: "تفسير البيانات", title: "اختبار خالد", story: "صبّ خالد الماء على أربع عينات وسجّل زمن مرور الماء: الرملية ٢٠ دقيقة، الغرينية ٣٠ دقيقة، الطفلية ٤٠ دقيقة، الطينية ٦٠ دقيقة. أي عينة يختارها مزارع يريد تربة تحتفظ بأكبر قدر من الماء؟", opts: [["الطينية", "الماء مرّ منها ببطء لأنها تحتفظ بالكثير من الماء."], ["الرملية", "مرّ الماء منها بسرعة لأنها تحتفظ بالقليل من الماء."], ["الغرينية", "حبيباتها أصغر من الرمل، لكن الماء مرّ منها أسرع من الطينية."], ["الطفلية", "مناسبة لنمو كثير من النباتات لأنها ليست رطبة جداً ولا جافة جداً، لكنها لا تحتفظ بأكبر قدر."]], right: 0, hint: "الزمن الأطول يعني أن الماء يتحرك ببطء، فالتربة تمسكه." },
+  { type: "riddle", skill: "الاستنتاج", title: "سرّ التربة الداكنة", story: "اكتشفي الجواب بأقل عدد من التلميحات.", clues: ["أنا خليط من بقايا مخلوقات حية بعد موتها وتحللها.", "أوجد في الطبقة السطحية الداكنة من التربة.", "استخدام المزارعين لي مثال على التدوير."], opts: ["الدبال", "الصخر", "اللابة", "الكهرمان"], right: 0, exp: "الدبال يجعل التربة غنية، وهي بنية داكنة أو سوداء وأفضل أنواع التربة لنمو النباتات." }
+]},
+12: { u: 3, title: "الأحافير والوقود الأحفوري", art: "🦴 🛢️ ☀️", goal: "فهم تكوّن الأحافير والفرق بين الموارد المتجددة وغير المتجددة", pz: [
+  { type: "order", skill: "التسلسل السببي", title: "من الصدفة إلى النموذج", story: "رتّبي كيف يتكوّن القالب ثم النموذج لصدفة قديمة.", items: ["يُدفن مخلوق له صدفة في الرسوبيات", "تتحول الرسوبيات إلى صخر", "يذوب الصدف داخل الصخر ويبقى قالب (تجويف)", "تتسرب المعادن الذائبة إلى القالب وتتصلب فيتكوّن النموذج"], hint: "القالب يأتي قبل النموذج." },
+  { type: "choice", skill: "التفسير", title: "لماذا لا يتجدد النفط؟", story: "قال أحمد إن النفط مورد غير متجدد. ما التفسير الصحيح؟", opts: [["لأنه يحتاج إلى ملايين السنين ليتكوّن", "تكوّن من بقايا نباتات وحيوانات عاشت قبل ملايين السنين، فلا يمكن تعويضه بسهولة."], ["لأنه يتكوّن في أسبوع واحد", "لو تكوّن بسرعة لأمكن تعويضه."], ["لأن الشمس مصدره المباشر الآن", "الطاقة الشمسية هي التي يمكن تعويضها بسرعة."]], right: 0, hint: "كم من الوقت يحتاج الوقود الأحفوري ليتكوّن؟" }
+]}
+};
+</script>
+<script>
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const AR = n => String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
+const LIDS = Object.keys(LESSONS).map(Number);
+const TOTAL = LIDS.reduce((n, i) => n + LESSONS[i].pz.length, 0);
+const KEY = "puzzles-sci3-v1";
+let S = { name: "", done: {} };
+function load() { try { const r = localStorage.getItem(KEY); if (r) S = Object.assign(S, JSON.parse(r)); } catch (e) { } }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } }
+const sum = () => Object.values(S.done).reduce((a, b) => a + b, 0);
+const cnt = () => Object.keys(S.done).length;
+const unitOf = id => UNITS.find(u => u.id === LESSONS[id].u);
+const starsFor = m => m === 0 ? 3 : m <= 2 ? 2 : 1;
+const starStr = n => "★".repeat(n) + "☆".repeat(3 - n);
+function flash(el, c) { el.classList.add(c); setTimeout(() => el.classList.remove(c), 450); }
+
+/* ---------- محركات الألغاز: كل محرك (العنصر، اللغز، العداد، الإنهاء) ---------- */
+function mOdd(el, p, st, fin) {
+  const rs = shuffle(p.reasons.map((t, i) => ({ t, ok: i === p.right })));
+  el.innerHTML = `<p class="hint">الخطوة ١: اضغطي على الدخيل.</p><div class="tray">${p.items.map((t, i) => `<button class="tile" data-i="${i}">${esc(t)}</button>`).join("")}</div><div class="s2" hidden><p class="hint">الخطوة ٢: لماذا هو دخيل؟</p><div class="opts">${rs.map((r, k) => `<button class="opt" data-k="${k}"><span>${esc(r.t)}</span></button>`).join("")}</div></div>`;
+  el.onclick = e => {
+    const t = e.target.closest(".tile");
+    if (t && !t.disabled) { if (+t.dataset.i === p.odd) { t.classList.add("ok"); el.querySelectorAll(".tile").forEach(x => x.disabled = true); $(".s2", el).hidden = false; } else { st.m++; flash(t, "no"); } return; }
+    const o = e.target.closest(".opt"); if (!o || o.disabled) return;
+    if (rs[+o.dataset.k].ok) { o.classList.add("right"); el.querySelectorAll(".opt").forEach(x => x.disabled = true); fin(); } else { st.m++; o.classList.add("wrong"); o.disabled = true; }
+  };
+}
+function mChoice(el, p, st, fin) {
+  const o = shuffle(p.opts.map((x, i) => ({ t: x[0], w: x[1], ok: i === p.right })));
+  el.innerHTML = `<div class="opts">${o.map((x, k) => `<button class="opt" data-k="${k}"><b>${"أبجد"[k]}</b><span>${esc(x.t)}</span></button>`).join("")}</div><div class="fbq" hidden></div>`;
+  el.onclick = e => {
+    const b = e.target.closest(".opt"); if (!b || b.disabled) return;
+    const x = o[+b.dataset.k], fb = $(".fbq", el); fb.hidden = false;
+    if (x.ok) { b.classList.add("right"); el.querySelectorAll(".opt").forEach(z => z.disabled = true); fb.className = "fbq good"; fb.innerHTML = `<b>أحسنتِ!</b><p>${esc(x.w)}</p>`; fin(); }
+    else { st.m++; b.classList.add("wrong"); b.disabled = true; fb.className = "fbq bad"; fb.innerHTML = `<b>فكّري مرة أخرى</b><p>${esc(x.w)}</p>`; }
+  };
+}
+function mMulti(el, p, st, fin) {
+  const o = shuffle(p.opts.map((t, i) => ({ t, ok: p.right.includes(i) })));
+  el.innerHTML = `<p class="hint">اضغطي على كل الإجابات الصحيحة ثم على «تحقّقي».</p><div class="opts">${o.map((x, k) => `<button class="opt" data-k="${k}"><b>${AR(k + 1)}</b><span>${esc(x.t)}</span></button>`).join("")}</div><div class="fbq" hidden></div><button class="btn chk">تحقّقي</button>`;
+  el.onclick = e => {
+    const b = e.target.closest(".opt");
+    if (b && !b.disabled) { b.classList.toggle("sel"); return; }
+    if (!e.target.closest(".chk")) return;
+    const sel = [...el.querySelectorAll(".opt.sel")].map(x => o[+x.dataset.k]);
+    const good = sel.filter(x => x.ok).length, bad = sel.length - good, all = o.filter(x => x.ok).length, fb = $(".fbq", el);
+    fb.hidden = false;
+    if (good === all && bad === 0) {
+      el.querySelectorAll(".opt").forEach((x, k) => { x.disabled = true; x.classList.remove("sel"); if (o[k].ok) x.classList.add("right"); });
+      $(".chk", el).hidden = true; fb.className = "fbq good"; fb.innerHTML = `<b>أحسنتِ!</b><p>${esc(p.exp)}</p>`; fin();
+    } else { st.m++; fb.className = "fbq bad"; fb.innerHTML = `<b>راجعي اختياراتك</b><p>اخترتِ ${AR(good)} إجابة صحيحة و${AR(bad)} غير صحيحة، والمطلوب ${AR(all)} إجابات صحيحة.</p>`; }
+  };
+}
+function mSort(el, p, st, fin) {
+  const items = shuffle(p.items.map(x => ({ t: x[0], b: x[1] })));
+  let sel = null, left = items.length;
+  el.innerHTML = `<p class="hint">اضغطي على البطاقة ثم على الصندوق المناسب.</p><div class="tray">${items.map(x => `<button class="tile" data-b="${x.b}">${esc(x.t)}</button>`).join("")}</div><div class="buckets" style="--n:${p.b.length}">${p.b.map((n, i) => `<div class="bucket" data-b="${i}"><h4>${esc(n)}</h4><div class="drop"></div></div>`).join("")}</div>`;
+  el.onclick = e => {
+    const t = e.target.closest(".tile");
+    if (t && t.parentElement.classList.contains("tray")) { el.querySelectorAll(".tray .tile").forEach(x => x.classList.remove("sel")); t.classList.add("sel"); sel = t; return; }
+    const bk = e.target.closest(".bucket");
+    if (bk && sel) {
+      if (sel.dataset.b === bk.dataset.b) { sel.classList.remove("sel"); sel.classList.add("ok"); $(".drop", bk).appendChild(sel); sel = null; if (--left === 0) fin(); }
+      else { st.m++; flash(sel, "no"); flash(bk, "no"); }
+    }
+  };
+}
+function mOrder(el, p, st, fin) {
+  const items = shuffle(p.items.map((t, i) => ({ t, i })));
+  let next = 0;
+  el.innerHTML = `<p class="hint">اضغطي على البطاقات بالترتيب الصحيح، من الأول إلى الأخير.</p><ol class="slots">${p.items.map(() => `<li class="slot"></li>`).join("")}</ol><div class="tray">${items.map(x => `<button class="tile" data-i="${x.i}">${esc(x.t)}</button>`).join("")}</div>`;
+  const slots = [...el.querySelectorAll(".slot")];
+  el.onclick = e => {
+    const t = e.target.closest(".tile"); if (!t || t.disabled) return;
+    if (+t.dataset.i === next) { slots[next].textContent = t.textContent; slots[next].classList.add("on"); t.disabled = true; t.style.visibility = "hidden"; if (++next === p.items.length) fin(); }
+    else { st.m++; flash(t, "no"); }
+  };
+}
+function mBuild(el, p, st, fin) {
+  const G = p.slots.map(s => shuffle(s.o.map((t, i) => ({ t, ok: i === s.r }))));
+  el.innerHTML = `<p class="hint">اختاري قطعة واحدة لكل خانة ثم اضغطي «اختبري مخلوقك».</p>${p.slots.map((s, i) => `<div class="slotg"><h4>${esc(s.n)}</h4><div class="opts">${G[i].map((o, k) => `<button class="opt" data-s="${i}" data-k="${k}"><span>${esc(o.t)}</span></button>`).join("")}</div></div>`).join("")}<div class="fbq" hidden></div><button class="btn chk">اختبري مخلوقك</button>`;
+  el.onclick = e => {
+    const b = e.target.closest(".opt");
+    if (b && !b.disabled) { el.querySelectorAll(`.opt[data-s="${b.dataset.s}"]`).forEach(x => x.classList.remove("sel", "wrong")); b.classList.add("sel"); return; }
+    if (!e.target.closest(".chk")) return;
+    const fb = $(".fbq", el); fb.hidden = false;
+    const picks = p.slots.map((s, i) => el.querySelector(`.opt.sel[data-s="${i}"]`));
+    if (picks.some(x => !x)) { fb.className = "fbq bad"; fb.innerHTML = "<b>أكملي الخانات</b><p>اختاري قطعة من كل خانة.</p>"; return; }
+    let bad = 0; picks.forEach((x, i) => { if (!G[i][+x.dataset.k].ok) { bad++; x.classList.remove("sel"); x.classList.add("wrong"); } });
+    if (bad === 0) { el.querySelectorAll(".opt").forEach(x => x.disabled = true); picks.forEach(x => x.classList.add("right")); $(".chk", el).hidden = true; fb.className = "fbq good"; fb.innerHTML = `<b>أحسنتِ!</b><p>${esc(p.reveal)}</p>`; fin(); }
+    else { st.m++; fb.className = "fbq bad"; fb.innerHTML = `<b>بعض القطع لا تناسب</b><p>راجعي الخانات الحمراء وغيّري اختيارك.</p>`; }
+  };
+}
+function mRiddle(el, p, st, fin) {
+  let shown = 1; const o = shuffle(p.opts.map((t, i) => ({ t, ok: i === p.right })));
+  el.innerHTML = `<ol class="clues">${p.clues.map((c, i) => `<li ${i ? "hidden" : ""}>تلميح ${AR(i + 1)}: ${esc(c)}</li>`).join("")}</ol><button class="btn ghost more">تلميح إضافي (يُنقص النجوم)</button><div class="opts" style="margin-top:10px">${o.map((x, k) => `<button class="opt" data-k="${k}"><b>${"أبجد"[k]}</b><span>${esc(x.t)}</span></button>`).join("")}</div><div class="fbq" hidden></div>`;
+  const more = $(".more", el); if (p.clues.length < 2) more.hidden = true;
+  el.onclick = e => {
+    if (e.target.closest(".more")) { el.querySelectorAll(".clues li")[shown].hidden = false; shown++; st.m++; if (shown === p.clues.length) more.hidden = true; return; }
+    const b = e.target.closest(".opt"); if (!b || b.disabled) return;
+    if (o[+b.dataset.k].ok) { b.classList.add("right"); el.querySelectorAll(".opt").forEach(x => x.disabled = true); more.hidden = true; const fb = $(".fbq", el); fb.hidden = false; fb.className = "fbq good"; fb.innerHTML = `<b>أحسنتِ!</b><p>${esc(p.exp)}</p>`; fin(); }
+    else { st.m++; b.classList.add("wrong"); b.disabled = true; }
+  };
+}
+const MOUNT = { odd: mOdd, choice: mChoice, multi: mMulti, sort: mSort, order: mOrder, build: mBuild, riddle: mRiddle };
+
+function mountPuzzle(box, id, n) {
+  const p = LESSONS[id].pz[n], key = id + "-" + n;
+  box.innerHTML = `<h3><span>${AR(n + 1)}</span>${esc(p.title)}</h3><div class="meta"><span class="skill">مهارة التفكير: ${esc(p.skill)}</span><span class="pst">${S.done[key] ? starStr(S.done[key]) : ""}</span></div><p class="story">${esc(p.story)}</p><div class="am"></div><div class="pfoot"></div>`;
+  box.classList.toggle("fin", !!S.done[key]);
+  const am = $(".am", box), pf = $(".pfoot", box);
+  function start() {
+    const st = { m: 0 }; pf.innerHTML = "";
+    if (p.hint) {
+      pf.innerHTML = `<button class="btn ghost hb">أحتاج تلميحاً</button><p class="hintbox" hidden></p>`;
+      $(".hb", pf).onclick = e => { const h = $(".hintbox", pf); if (h.hidden) { st.m++; h.hidden = false; h.textContent = p.hint; e.target.hidden = true; } };
+    }
+    MOUNT[p.type](am, p, st, () => {
+      const s = starsFor(st.m); if (s > (S.done[key] || 0)) { S.done[key] = s; save(); }
+      box.classList.add("fin"); $(".pst", box).textContent = starStr(S.done[key]);
+      pf.innerHTML = `<div class="win">لغز محلول! حصلتِ على ${AR(s)} من ٣ نجوم</div><button class="btn ghost again">أعيدي اللغز</button>`;
+      $(".again", pf).onclick = start; setNav();
+    });
+  }
+  start();
+}
+
+/* ---------- العروض ---------- */
+const app = () => $("#app");
+function setNav(active) {
+  if (active) document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + active));
+  $("#stars").innerHTML = `<span class="sico">★</span> ${AR(sum())} <small>من ${AR(TOTAL * 3)}</small>`;
+}
+function lstars(id) { const L = LESSONS[id]; let s = 0, c = 0; L.pz.forEach((_, n) => { const v = S.done[id + "-" + n]; if (v) { s += v; c++; } }); return { s, c, max: L.pz.length * 3 }; }
+function levelName(n) { return n >= 60 ? "عالمة ماهرة" : n >= 36 ? "محققة بارعة" : n >= 12 ? "مستكشفة نشيطة" : "مستكشفة مبتدئة"; }
+function unitDone(u) { return u.ls.reduce((n, id) => n + lstars(id).c, 0); }
+
+function viewHome() {
+  setNav("home"); const st = sum(), pct = Math.round((st / (TOTAL * 3)) * 100), all = cnt() === TOTAL;
+  app().innerHTML = `<section class="hero"><div><p class="eyebrow">علوم الصف الثالث الابتدائي · الفصل الدراسي الأول · خطة إثرائية</p>
+    <h1>${S.name ? "أهلاً " + esc(S.name) + "، هل أنتِ جاهزة؟" : "ألغاز علماء الصف الثالث"}</h1>
+    <p class="lead">ثلاث غرف مغلقة، وفي كل غرفة ألغاز تحتاج إلى تفكير ذكي لا إلى حفظ فقط. حلّي الألغاز، واجمعي النجوم، وافتحي صندوق الكنز.</p>
+    <div class="namebox"><label for="nm">اسمك على الشهادة</label><div><input id="nm" type="text" maxlength="30" placeholder="اكتبي اسمك هنا" value="${esc(S.name)}"><button class="btn" id="savename">حفظ</button></div></div></div>
+    <div class="prog"><div class="ring" style="--p:${pct}"><b>${AR(pct)}٪</b></div><p><b>${levelName(st)}</b><br>${AR(st)} نجمة من ${AR(TOTAL * 3)}</p></div></section>
+    <div class="how"><div><b>١ فكّري</b> قبل أن تضغطي، واقرئي القصة جيداً.</div><div><b>٢ جرّبي</b> وإذا أخطأتِ فاقرئي التفسير وحاولي من جديد.</div><div><b>٣ انتبهي</b> كلما قلّ الخطأ والتلميح زادت النجوم.</div></div>
+    ${UNITS.map(u => { const d = unitDone(u), n = u.ls.length * 2; return `<section class="room" style="--uc:${u.color}"><header><span class="un">${AR(u.id)}</span><h2>${esc(u.name)}<small>${esc(u.sub)}</small></h2><span class="key ${d === n ? "open" : ""}">${d === n ? "الغرفة مفتوحة" : "ألغاز محلولة: " + AR(d) + " من " + AR(n)}</span></header>
+      <div class="lgrid">${u.ls.map(id => { const x = lstars(id); return `<a class="lcard" href="#l${id}"><span class="art" aria-hidden="true">${LESSONS[id].art}</span><span class="lt">الدرس ${AR(id)}</span><b>${esc(LESSONS[id].title)}</b><span class="ls">${x.c ? starStr(Math.round(x.s / LESSONS[id].pz.length)) : "☆☆☆"}</span></a>`; }).join("")}</div></section>`; }).join("")}
+    ${all ? `<section class="treasure"><h2>فتحتِ صندوق الكنز!</h2><div id="cert"></div></section>` : ""}
+    <p class="foot">إعداد المعلمة: هند الحيسوني · الألغاز مبنية على دروس علوم الصف الثالث للفصل الدراسي الأول</p>`;
+  $("#savename").onclick = () => { S.name = $("#nm").value.trim(); save(); viewHome(); };
+  $("#nm").onkeydown = e => { if (e.key === "Enter") $("#savename").click(); };
+  if (all) drawCert();
+}
+function drawCert() {
+  const c = $("#cert"), d = new Date().toLocaleDateString("ar-SA", { year: "numeric", month: "long", day: "numeric" });
+  c.innerHTML = `<div class="cert"><p class="c1">شهادة تميّز في التفكير العلمي</p><p>تشهد المعلمة <b>هند الحيسوني</b> بأن الطالبة</p><p class="cn">${S.name ? esc(S.name) : "............"}</p><p>حلّت ألغاز علوم الصف الثالث الابتدائي، الفصل الدراسي الأول، وجمعت <b>${AR(sum())}</b> نجمة من ${AR(TOTAL * 3)}.</p><p class="cd">${d}</p></div><p class="hint">التقطي صورة للشاشة لتحتفظي بالشهادة.</p>`;
+}
+function viewLesson(id) {
+  const L = LESSONS[id]; if (!L) return viewHome();
+  setNav("home"); const u = unitOf(id), prev = LIDS[LIDS.indexOf(id) - 1], nxt = LIDS[LIDS.indexOf(id) + 1];
+  app().innerHTML = `<div style="--uc:${u.color}"><a class="back" href="#home">‹ الرئيسية</a>
+    <header class="lhead"><div><p class="eyebrow">${esc(u.name)} · الدرس ${AR(id)}</p><h1>${esc(L.title)}</h1></div><div class="bigart" aria-hidden="true">${L.art}</div></header>
+    ${L.pz.map((_, n) => `<section class="act" id="pz${n}"></section>`).join("")}
+    <div class="pager">${prev ? `<a class="btn ghost" href="#l${prev}">‹ الدرس السابق</a>` : "<span></span>"}${nxt ? `<a class="btn ghost" href="#l${nxt}">الدرس التالي ›</a>` : `<a class="btn" href="#home">الرئيسية ›</a>`}</div></div>`;
+  L.pz.forEach((_, n) => mountPuzzle($("#pz" + n), id, n));
+}
+function viewTeacher() {
+  setNav("teacher");
+  const rows = LIDS.map(id => LESSONS[id].pz.map((p, n) => `<tr>${n === 0 ? `<td rowspan="${LESSONS[id].pz.length}"><b>${AR(id)}. ${esc(LESSONS[id].title)}</b><br><small>${esc(LESSONS[id].goal)}</small></td>` : ""}<td>${esc(p.title)}</td><td>${esc(p.skill)}</td></tr>`).join("")).join("");
+  app().innerHTML = `<a class="back" href="#home">‹ الرئيسية</a>
+  <div class="tp"><h2>دليل المعلمة: الخطة الإثرائية</h2><p>تحوّل الخطة دروس علوم الصف الثالث (١٢ درساً) إلى ${AR(TOTAL)} لغزاً تفاعلياً، لكل درس لغزان من مستويات التفكير العليا. مدة اللغز الواحد من ٥ إلى ١٠ دقائق، فيصلح لركن الإثراء أو آخر الحصة أو الواجب المنزلي.</p></div>
+  <div class="tp"><h2>طريقة الاستخدام</h2><ol><li>بعد شرح الدرس وتثبيته، تفتح الطالبة صفحة الدرس وتحل اللغزين.</li><li>اطلبي منها أن تكتب توقعها أو سببها قبل الضغط، ثم تقارنه بالتفسير الظاهر.</li><li>النجوم تقيس جودة التفكير: ثلاث نجوم بلا خطأ ولا تلميح، وتقلّ مع الأخطاء والتلميحات.</li><li>يمكن للطالبة إعادة اللغز لرفع نجومها، وعند حلّ كل الألغاز تظهر شهادة باسمها.</li></ol></div>
+  <div class="tp"><h2>مهارات التفكير المستهدفة</h2><div class="tw"><table><thead><tr><th>المهارة</th><th>معناها للطالبة</th></tr></thead><tbody>${Object.keys(SK).map(k => `<tr><td><b>${esc(k)}</b></td><td>${esc(SK[k])}</td></tr>`).join("")}</tbody></table></div></div>
+  <div class="tp"><h2>خريطة الألغاز</h2><div class="tw"><table><thead><tr><th>الدرس وهدفه</th><th>اللغز</th><th>المهارة</th></tr></thead><tbody>${rows}</tbody></table></div></div>
+  <div class="tp"><h2>أسئلة نقاش بعد اللعب</h2><ul><li>ما اللغز الذي احتاج إلى تفكير أكثر؟ ولماذا؟</li><li>كيف عرفتِ أن جوابك صحيح؟ ما الدليل؟</li><li>لو غيّرنا معلومة واحدة في اللغز، ماذا سيتغير؟</li></ul></div>
+  <div class="tp"><h2>تصفير تقدم الطالبة</h2><p class="hint">يحذف النجوم المحفوظة في هذا المتصفح فقط.</p><button class="btn ghost" id="rst">مسح التقدم</button></div>`;
+  $("#rst").onclick = e => { if (e.target.dataset.sure) { S.done = {}; save(); viewHome(); location.hash = "#home"; } else { e.target.dataset.sure = 1; e.target.textContent = "اضغطي مرة أخرى للتأكيد"; } };
+}
+function route() {
+  const h = (location.hash || "#home").slice(1);
+  if (h === "teacher") viewTeacher(); else if (/^l\d+$/.test(h)) viewLesson(+h.slice(1)); else viewHome();
+  window.scrollTo({ top: 0 });
+}
+load(); window.addEventListener("hashchange", route); route();
+</script>
+</body>
+</html>
